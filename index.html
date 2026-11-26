@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Trades App Studio</title>
+  <meta name="description" content="Trades App Studio builds apps and websites for trades businesses. Operated by WebMobril Technologies.">
+  <style>:root {
+  --bg: #f6f4f0;
+  --ink: #1c1b19;
+  --muted: #5c5852;
+  --line: #d9d4cb;
+  --card: #fffcf8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 18px; }
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem 2rem;
+}
+.card {
+  width: 100%;
+  max-width: 38rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 2.25rem 2rem;
+}
+.brand {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+}
+h1 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  margin-bottom: 1.75rem;
+}
+.operator {
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+.address {
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+footer {
+  padding: 0 1.5rem 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+@media (max-width: 480px) {
+  .card { padding: 1.75rem 1.25rem; }
+}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <p class="brand">Trades App Studio</p>
+      <h1>App and web builds for trades businesses.</h1>
+      <p class="operator">Operated by WebMobril Technologies</p>
+      <p class="address">Five Greentree, 525 Rte 73 N, Ste 104, Marlton, NJ 08053</p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Trades App Studio</p>
+  </footer>
+</body>
+</html>
